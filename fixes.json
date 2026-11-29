@@ -350,7 +350,8 @@
   "model": "birefnet-general"
  },
  "86c0c7_2a3480471f8246cbaf549ec764be76f6": {
-  "drop": true
+  "grey": {},
+  "model": "birefnet-general"
  },
  "86c0c7_2a7830d44b5e4a90977eb6ca12c54f92": {
   "grey": {},
@@ -560,6 +561,14 @@
     0.8,
     12,
     120
+   ]
+  ],
+  "erase": [
+   [
+    0.29,
+    0.36,
+    0.725,
+    0.525
    ]
   ]
  },
@@ -781,7 +790,8 @@
   "model": "birefnet-general"
  },
  "86c0c7_6c05c6b5467949d6beee87717d79929e": {
-  "drop": true
+  "grey": {},
+  "model": "birefnet-general"
  },
  "86c0c7_6c6c1d11c28f4faf8f4d633d2373ade8": {
   "grey": {},
@@ -1359,7 +1369,8 @@
   ]
  },
  "86c0c7_cc7a9a2afc16494d97cc1e662ea76229": {
-  "drop": true
+  "grey": {},
+  "model": "birefnet-general"
  },
  "86c0c7_cc8b69fe07bb43d3b0f9c473e0787532": {
   "grey": {},
@@ -1484,7 +1495,8 @@
   "model": "birefnet-general"
  },
  "86c0c7_dae71acf256c4716a575bc062d393bf4": {
-  "drop": true
+  "grey": {},
+  "model": "birefnet-general"
  },
  "86c0c7_db2150da158a4f10baa9c7dff3ec5d8f": {
   "model": "birefnet-general",
@@ -1695,6 +1707,198 @@
     18,
     120
    ]
+  ]
+ },
+ "86c0c7_cbdf648806594172ae53ae8339a9730d": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_d0ba51f0fdce41ffb4691e3ab69a2e2c": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_ab82086f0685467fa98a0b2e889cc0b6": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_499e195957eb41e4b091ce655566de87": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_0d75c8a7a6ae4706a5dc62c7e2b074d6": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_0c19d319ca3d409db5a0c2f69b739e29": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_fbeba70a4cd840abb75d62f708e9bd54": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_c188cd77f4e7461eb586f706fd41d6fa": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_6ae605b2b2bf477a82ce6768a058b1d3": {
+  "grey": {},
+  "model": "birefnet-general"
+ },
+ "86c0c7_90ebdfaec69142e6850068f33ce6d7f4": {
+  "fill": true,
+  "model": "birefnet-general",
+  "wall": 0
+ },
+ "86c0c7_e29821b3133c4612b2db0c785ae6f71a": {
+  "fill": true,
+  "model": "birefnet-general",
+  "wall": 0
+ },
+ "86c0c7_3de19a4b49f2478bafedc1e626b150d1": {
+  "source": "86c0c7_fbfbef358f194a5f8b2fdd16d8ed3629~mv2.jpg",
+  "model": "birefnet-general",
+  "min_part": 1.0,
+  "clear": [
+   [
+    0,
+    0.6,
+    1,
+    1,
+    12,
+    120
+   ],
+   [
+    0,
+    0,
+    1,
+    0.42,
+    10,
+    170
+   ]
+  ]
+ },
+ "86c0c7_4c54271ac69b49788f819ba9a5cdc963": {
+  "source": "86c0c7_da1b3e5c3c6148aa96f5b8f159dfd98b~mv2.jpeg",
+  "model": "birefnet-general",
+  "min_part": 1.0,
+  "clear": [
+   [
+    0,
+    0.6,
+    1,
+    1,
+    12,
+    120
+   ],
+   [
+    0,
+    0,
+    1,
+    0.42,
+    10,
+    170
+   ]
+  ]
+ },
+ "86c0c7_32241387dbf14211b4bc27f1efd47649": {
+  "source": "86c0c7_2ebb21b99ffc4a6290dc864edd1b3455~mv2.jpeg",
+  "model": "birefnet-general",
+  "min_part": 1.0,
+  "clear": [
+   [
+    0,
+    0.6,
+    1,
+    1,
+    12,
+    120
+   ],
+   [
+    0,
+    0,
+    1,
+    0.42,
+    10,
+    170
+   ]
+  ]
+ },
+ "86c0c7_164ce742ce7b4be9ba5face768860d33": {
+  "source": "86c0c7_fb7f130a200348038853f175936916c6~mv2.jpeg",
+  "model": "birefnet-general",
+  "min_part": 1.0,
+  "clear": [
+   [
+    0,
+    0.6,
+    1,
+    1,
+    12,
+    120
+   ],
+   [
+    0,
+    0,
+    1,
+    0.42,
+    10,
+    170
+   ]
+  ]
+ },
+ "86c0c7_72a51ee07a1b4a42af12728d25716526": {
+  "source": "86c0c7_ad5f2365b4934b579b0b11b061fbc458~mv2.jpeg",
+  "model": "birefnet-general",
+  "min_part": 1.0,
+  "clear": [
+   [
+    0,
+    0.6,
+    1,
+    1,
+    12,
+    120
+   ],
+   [
+    0,
+    0,
+    1,
+    0.42,
+    10,
+    170
+   ]
+  ]
+ },
+ "86c0c7_3c1f0c0b59a54efbb714ccb5335a8783": {
+  "grey": {},
+  "model": "birefnet-general",
+  "only": [
+   0,
+   0,
+   0.5,
+   1
+  ]
+ },
+ "86c0c7_a4973138ef304be48e4acc76a90487e0": {
+  "grey": {},
+  "model": "birefnet-general",
+  "only": [
+   0,
+   0,
+   0.5,
+   1
+  ],
+  "source": "86c0c7_d0b69876a605493495432924e26b641d~mv2.jpeg"
+ },
+ "86c0c7_5c7d255c9d354a73a119c109d565cd59": {
+  "grey": {},
+  "model": "birefnet-general",
+  "only": [
+   0,
+   0,
+   0.5,
+   1
   ]
  }
 }
