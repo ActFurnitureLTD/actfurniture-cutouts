@@ -1369,7 +1369,6 @@
   ]
  },
  "86c0c7_cc7a9a2afc16494d97cc1e662ea76229": {
-  "grey": {},
   "model": "birefnet-general"
  },
  "86c0c7_cc8b69fe07bb43d3b0f9c473e0787532": {
@@ -1715,7 +1714,15 @@
  },
  "86c0c7_d0ba51f0fdce41ffb4691e3ab69a2e2c": {
   "grey": {},
-  "model": "birefnet-general"
+  "model": "birefnet-general",
+  "erase": [
+   [
+    0.28,
+    0.745,
+    0.71,
+    0.945
+   ]
+  ]
  },
  "86c0c7_ab82086f0685467fa98a0b2e889cc0b6": {
   "grey": {},
@@ -1748,7 +1755,15 @@
  "86c0c7_90ebdfaec69142e6850068f33ce6d7f4": {
   "fill": true,
   "model": "birefnet-general",
-  "wall": 0
+  "wall": 0,
+  "erase": [
+   [
+    0.16,
+    0.785,
+    0.84,
+    0.915
+   ]
+  ]
  },
  "86c0c7_e29821b3133c4612b2db0c785ae6f71a": {
   "fill": true,
@@ -1897,7 +1912,7 @@
   "only": [
    0,
    0,
-   0.5,
+   0.465,
    1
   ]
  }
