@@ -1369,7 +1369,15 @@
   ]
  },
  "86c0c7_cc7a9a2afc16494d97cc1e662ea76229": {
-  "model": "birefnet-general"
+  "model": "birefnet-general",
+  "erase": [
+   [
+    0.305,
+    0.23,
+    0.42,
+    0.7
+   ]
+  ]
  },
  "86c0c7_cc8b69fe07bb43d3b0f9c473e0787532": {
   "grey": {},
