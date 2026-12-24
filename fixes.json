@@ -16,12 +16,20 @@
   "grey": {},
   "min_part": 1.0,
   "model": "birefnet-general",
-  "source": "86c0c7_ee9d89c636c84a4cb5d0d426ea937f67~mv2.jpeg",
-  "only": [
-   0,
-   0,
-   0.5,
-   1
+  "source": "86c0c7_6ce12d2335434ef19f3c01589a6d76f5~mv2.jpeg",
+  "erase": [
+   [
+    0.31,
+    0,
+    0.44,
+    0.44
+   ],
+   [
+    0.58,
+    0,
+    0.71,
+    0.44
+   ]
   ]
  },
  "86c0c7_03de54e29b3c4a5cbc248514f4f41785": {
